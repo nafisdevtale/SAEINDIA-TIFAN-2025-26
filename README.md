@@ -1,4 +1,4 @@
-# SAEINDIA TIFAN 2026 — Automated Multi-Vegetable Transplanter
+# SAEINDIA TIFAN 2025-26 — Automated Multi-Vegetable Transplanter
 
 <p align="center">
   <strong>AGRICULTURAL AUTOMATION · EMBEDDED CONTROL · ELECTROMECHANICAL INTEGRATION</strong>
