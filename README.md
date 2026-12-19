@@ -46,6 +46,7 @@ The following sections preserve the detailed documentation for this completed 20
 ---
 
 ## Archived project documentation — 2025–26 Automated Multi-Vegetable Transplanter
+
 ## 1. Project overview
 
 Agricultural transplanting involves repetitive, carefully timed operations. This project explores how embedded control, motor actuation, sensing and an integrated electrical power system can be combined into an automated seedling-transplanting machine.
@@ -243,13 +244,13 @@ SAEINDIA-TIFAN-2025-26/
 
 ## 10. Scope and documentation note
 
-This repository records the project scope, publicly documented subsystem choices and engineering work associated with the 2026 transplanter. It is not a complete manufacturing package or a substitute for controlled engineering drawings, safety reviews or machine operating procedures.
+The archived sections in this README record the publicly documented subsystem choices and engineering work associated with the 2025–26 transplanter. The separate 2026–27 project page records only the newer machine's current documented design baseline. Neither set of notes is a complete manufacturing package or a substitute for controlled engineering drawings, safety reviews or machine operating procedures.
 
 For future revisions, technical claims should be supported by documented tests and measured results. No unverified performance, throughput or field-efficiency figures are claimed here.
 
 ---
 
 <p align="center">
-  <strong>TEAM INTERCEPTOR · SAEINDIA TIFAN 2026</strong><br/>
-  <sub>Engineering agricultural automation through embedded control and integrated electromechanical systems.</sub>
+  <strong>TEAM INTERCEPTOR · SAEINDIA TIFAN ENGINEERING PORTFOLIO</strong><br/>
+  <sub>2025–26 Automated Transplanter · 2026–27 Four-Row Autonomous Multirow Weeder</sub>
 </p>
