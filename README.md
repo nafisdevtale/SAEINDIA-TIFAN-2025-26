@@ -1,23 +1,51 @@
-# SAEINDIA TIFAN 2025-26 — Automated Multi-Vegetable Transplanter
+# Team Interceptor — SAEINDIA TIFAN Engineering Portfolio
 
 <p align="center">
-  <strong>AGRICULTURAL AUTOMATION · EMBEDDED CONTROL · ELECTROMECHANICAL INTEGRATION</strong>
+  <strong>AGRICULTURAL AUTOMATION · EMBEDDED CONTROL · ELECTROMECHANICAL SYSTEMS · MACHINE INTELLIGENCE</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Competition-SAEINDIA%20TIFAN%202026-153448?style=flat-square" alt="SAEINDIA TIFAN 2026" />
-  <img src="https://img.shields.io/badge/Outcome-Qualified%20for%208th%20Edition%20Finals-16856D?style=flat-square" alt="Qualified for finals" />
+  <img src="https://img.shields.io/badge/Current%20Project-TIFAN%202027-153448?style=flat-square" alt="SAEINDIA TIFAN 2027" />
+  <img src="https://img.shields.io/badge/Previous%20Project-TIFAN%202026-16856D?style=flat-square" alt="SAEINDIA TIFAN 2026" />
   <img src="https://img.shields.io/badge/Focus-Electronics%20%26%20Embedded%20Systems-315B86?style=flat-square" alt="Electronics and embedded systems" />
 </p>
 
-An electrically powered **multi-vegetable seedling transplanter** developed for the SAEINDIA TIFAN competition. The machine uses an automated pick-and-place approach to support seedling transplantation through coordinated electromechanical subsystems.
+This repository brings together Team Interceptor's SAEINDIA TIFAN engineering work across two competition seasons. The 2025–26 transplanter documentation and firmware are retained as a historical project; the 2026–27 autonomous weeder is documented separately so that the two machines, their hardware and their code are not mixed.
 
-**My role:** Electronics Team Lead, **Team Interceptor**  
-**Institution:** Dr. D. Y. Patil College of Engineering, Akurdi, Pune  
-**Competition outcome:** Qualified for the **8th Edition SAEINDIA TIFAN 2026 Finals**, concluded on 2–3 April 2026.
+## Current project — SAEINDIA TIFAN 2027
+
+**Four-Row Autonomous Multirow Weeder**
+
+Team Interceptor's current project is a four-row autonomous multirow weeder. My responsibilities are **Electronics Lead**, with an additional **AI Insights (proxy lead)** role.
+
+| Area | Current documented baseline |
+|---|---|
+| Embedded computing | Raspberry Pi 5 (4 GB) |
+| Motion platform | NEMA 23 stepper motors |
+| Stepper drivers | DM542 |
+| Energy storage | 36 V, 30 Ah lithium-ion battery retained from the previous project |
+| Power conversion | 300 W step-down converter |
+| Vision | Camera target: 1080p at 60 fps, suitable field of view at approximately 70–80 cm; selection remains separate from the confirmed hardware list |
+| AI workstream | AI insights work is part of the project; model and deployment details will be documented when verified |
+
+The Phase I presentation milestone was **12 December 2026**. The component list above records the current design baseline, not a claim that every subsystem has completed integration or field validation.
+
+**[Open the 2026–27 project technical overview](2026-27_Multirow_Weeder/README.md)** for the electronics baseline, system boundaries, and items awaiting verified implementation details.
+
+## Previous project — SAEINDIA TIFAN 2025–26
+
+**Automated Multi-Vegetable Transplanter**
+
+- Role: Electronics Team Lead, Team Interceptor.
+- Outcome: Qualified for the 8th Edition SAEINDIA TIFAN 2026 Finals.
+- Historical firmware: [Arduino_Code](Arduino_Code/).
+- Machine and subsystem photographs: [Images](Images/).
+
+The following sections preserve the detailed documentation for this completed 2025–26 transplanter. Its Arduino Mega, NEMA 17, TB6600 and BTS7960 implementation must not be treated as the hardware baseline for the 2026–27 weeder.
 
 ---
 
+## Archived project documentation — 2025–26 Automated Multi-Vegetable Transplanter
 ## 1. Project overview
 
 Agricultural transplanting involves repetitive, carefully timed operations. This project explores how embedded control, motor actuation, sensing and an integrated electrical power system can be combined into an automated seedling-transplanting machine.
@@ -162,7 +190,7 @@ The project involved practical integration challenges, including:
 
 ## 7. Project gallery
 
-The repository includes project photographs and subsystem documentation.
+The repository includes project photographs and subsystem documentation for the 2025–26 transplanter. These images do not depict the 2026–27 weeder.
 
 ### Complete machine
 ![Complete Machine](Images/Complete_Machine.jpeg)
@@ -196,17 +224,19 @@ The repository includes project photographs and subsystem documentation.
 
 The finals were concluded on **2–3 April 2026** at Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri.
 
-This repository documents the **2025–26 Automated Multi-Vegetable Transplanter**. Team Interceptor's subsequent **2026–27 Four-Row Autonomous Multirow Weeder** is a separate competition project and is not documented here.
+This archived section documents only the **2025–26 Automated Multi-Vegetable Transplanter**. Team Interceptor's subsequent **2026–27 Four-Row Autonomous Multirow Weeder** has its own [technical overview](2026-27_Multirow_Weeder/README.md).
 
 ---
 
 ## 9. Repository structure
 
 ```text
-SAEINDIA-TIFAN-PROJECT/
-├── Arduino_Code/          # Embedded control software
-├── Images/                # Machine and subsystem photographs
-└── README.md              # Project overview and documentation
+SAEINDIA-TIFAN-2025-26/
+├── 2026-27_Multirow_Weeder/
+│   └── README.md          # Current four-row autonomous weeder overview
+├── Arduino_Code/          # Archived 2025–26 transplanter firmware
+├── Images/                # 2025–26 transplanter photographs
+└── README.md              # Team Interceptor TIFAN portfolio
 ```
 
 ---
